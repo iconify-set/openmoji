@@ -10642,6 +10642,9 @@ enum Openmoji: string
     /** @see https://icones.js.org/collection/openmoji?icon=openmoji:santa-claus-medium-skin-tone */
     case SantaClausMediumSkinTone = 'openmoji:santa-claus-medium-skin-tone';
 
+    /** @see https://icones.js.org/collection/openmoji?icon=openmoji:sardinia-flag */
+    case SardiniaFlag = 'openmoji:sardinia-flag';
+
     /** @see https://icones.js.org/collection/openmoji?icon=openmoji:sari */
     case Sari = 'openmoji:sari';
 
