@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `openmoji` |
-| Icons | 4,550 |
+| Icons | 4,551 |
 | Deprecated icons | 35 (hidden by Iconify, still rendered) |
 | Author | [OpenMoji](https://github.com/hfg-gmuend/openmoji) |
 | License | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (`CC-BY-SA-4.0`) |

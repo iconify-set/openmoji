@@ -10858,6 +10858,9 @@ enum Openmoji: string
     /** @see https://icones.js.org/collection/openmoji?icon=openmoji:shushing-face */
     case ShushingFace = 'openmoji:shushing-face';
 
+    /** @see https://icones.js.org/collection/openmoji?icon=openmoji:sicily-flag */
+    case SicilyFlag = 'openmoji:sicily-flag';
+
     /** @see https://icones.js.org/collection/openmoji?icon=openmoji:sign-of-the-horns */
     case SignOfTheHorns = 'openmoji:sign-of-the-horns';
 
